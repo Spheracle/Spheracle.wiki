@@ -1,1 +1,1 @@
-To be written 3
+Javelin comes with base classes and interfaces for building your application's Domain Layer and Application Service layer. 
