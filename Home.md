@@ -1,1 +1,1 @@
-To be written. 1
+Javelin is PHP library for writing your application's domain logic in a framework-independent way. Javelin uses the concepts of Domain-Driven Design to create modular and readable domain logic code. Out of the box, Javelin provides classes and interfaces for both your application's Domain layer and Application Service layer.
