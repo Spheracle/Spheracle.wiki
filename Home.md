@@ -1,1 +1,1 @@
-Javelin is a PHP library consisting of classes and interfaces that form the building blocks of [Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design). 
+Spheracle is a PHP library that utilizes concepts of [Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) to help you build modular application logic.
