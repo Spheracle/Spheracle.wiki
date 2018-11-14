@@ -1,4 +1,4 @@
-#Value Objects
+# Value Objects
 
 A Value Object (a Value) represents a descriptive aspect of a domain, with no conceptual identity. Value Objets are intended to represent design elements in which we only care about what they are. Value Objects typically share at least one of three characteristics. 
 
